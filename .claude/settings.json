@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install:*)",
+      "Bash(ls /Users/fangkun/Desktop/2026projects/kun-code/node_modules/@mariozechner/pi-ai/dist/*.d.ts)",
+      "Bash(npm run:*)",
+      "Bash(ls /Users/fangkun/Desktop/2026projects/kun-code/.env*)",
+      "Bash(npm list:*)",
+      "Bash(pnpm install:*)",
+      "Bash(sudo npm:*)",
+      "Bash(brew upgrade:*)"
+    ]
+  }
+}

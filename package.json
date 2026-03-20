@@ -1,0 +1,17 @@
+{
+  "name": "kun-code",
+  "version": "0.1.0",
+  "description": "A code agent powered by pi-agent-core",
+  "private": true,
+  "scripts": {
+    "build": "pnpm -r build",
+    "dev": "pnpm --filter @kun-code/cli dev"
+  },
+  "keywords": [
+    "ai",
+    "agent",
+    "code"
+  ],
+  "author": "",
+  "license": "MIT"
+}

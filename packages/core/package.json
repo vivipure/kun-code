@@ -1,0 +1,23 @@
+{
+  "name": "@kun-code/core",
+  "version": "0.1.0",
+  "description": "Shared agent tools and utilities for kun-code",
+  "type": "module",
+  "main": "dist/index.js",
+  "exports": {
+    ".": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch"
+  },
+  "dependencies": {
+    "@mariozechner/pi-agent-core": "^0.60.0",
+    "@sinclair/typebox": "^0.34.0"
+  },
+  "devDependencies": {
+    "@types/node": "^25.5.0",
+    "typescript": "^5.9.3"
+  },
+  "license": "MIT"
+}
